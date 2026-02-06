@@ -1,1 +1,4 @@
+*[[:space:]]1.ipynb filter=lfs diff=lfs merge=lfs -text
+*[[:space:]]app.py filter=lfs diff=lfs merge=lfs -text
+*[[:space:]]model_caatdog.h5 filter=lfs diff=lfs merge=lfs -text
 model_catdog.h5 filter=lfs diff=lfs merge=lfs -text
